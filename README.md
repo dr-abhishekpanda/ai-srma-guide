@@ -1,5 +1,7 @@
 # AI-SRMA: A Step-by-Step Guide
 
+**[Open the Guide](https://dr-abhishekpanda.github.io/ai-srma-guide/)**
+
 AI-Assisted Systematic Review & Meta-Analysis: A Step-by-Step Guide, from Ideation to Publication.
 
 An interactive, single-file web guide that takes researchers through 22 steps in 5 phases, with exit checklists, a Prompt Library, a Tool Directory, a PRISMA 2020 Checklist, an AI-Use Disclosure Builder, a glossary and references. It works offline in any modern browser on phones, tablets and computers. Progress and notes are saved only in the reader's own browser.
